@@ -1,0 +1,26 @@
+Experiment No. 2.
+
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Description:
+This page builds a personal profile titled "Personal Profile" with main heading "My Personal Profile" and three sections: "About Me", "My Hobbies", and "Connect With Me". It introduces Drishti (first-year computer science student at Chitkara University) using bold, italic, and strikethrough formatting for hobbies ("walk and explore,", "listen to music", crossed-out "play video games", and "learn coding"), plus a hyperlink to the college website. Note: only the rendered page text was received here, so raw HTML comments are not visible in the extracted view.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Personal Profile                                                  |
++-------------------------------------------------------------------+
+| My Personal Profile                                               |
+|                                                                   |
+| About Me                                                          |
+| Hello! My name is Drishti. I am a first-year computer science     |
+| student at Chitkara University learning web development. This is  |
+| my first webpage created using basic HTML5 elements.              |
+|                                                                   |
+| My Hobbies                                                        |
+| In my free time, I like to walk and explore,, listen to music,    |
+| and [play video games] and learn coding.                          |
+|                                                                   |
+| Connect With Me                                                   |
+| You can check out my college website by visiting [this link].     |
++-------------------------------------------------------------------+

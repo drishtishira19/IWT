@@ -1,0 +1,19 @@
+Experiment No. 19.
+
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Description:
+Pairs a collapsible Bootstrap navbar with equal-height cards (h-100), button variants, and a form-control input inside a two-column responsive grid. No webpage was uploaded for Experiment 19, so this uses a standard portal layout.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| [Navbar] Student Portal                     Courses   Request     |
++-------------------------------------------------------------------+
+| +-------------------------------+ +-----------------------------+ |
+| | 26CSE0106 - IWT               | | Lab Slot Request            | |
+| | HTML5, CSS3, Bootstrap labs.  | | Roll Number                 | |
+| | [ Ask TA ]                    | | [                         ] | |
+| |                               | | [ Submit ]                  | |
+| +-------------------------------+ +-----------------------------+ |
++-------------------------------------------------------------------+

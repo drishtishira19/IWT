@@ -1,0 +1,27 @@
+Experiment No. 5.
+
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Description:
+This page builds "Annual College Fest - Aurora 2026" as a media gallery with three sections: Event Photo, Event Theme Song, and Event Highlights Video. The image includes alt text ("Students enjoying the college fest"), while the audio and video blocks show fallback messages when opened in a viewer without media playback support.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| College Event Webpage                                             |
++-------------------------------------------------------------------+
+| Annual College Fest - Aurora 2026                                 |
+| Welcome to the official media gallery for our annual college      |
+| cultural and tech festival.                                       |
+|                                                                   |
+| Event Photo                                                       |
+| [ Image: Students enjoying the college fest ]                     |
+|                                                                   |
+| Event Theme Song                                                  |
+| Your browser does not support the audio element.                  |
+| (In a full browser: [ >  0:00 / ----  volume ])                   |
+|                                                                   |
+| Event Highlights Video                                            |
+| Your browser does not support the video tag.                      |
+| (In a full browser: [ Video frame + playback controls ])          |
++-------------------------------------------------------------------+

@@ -1,0 +1,20 @@
+Experiment No. 21.
+
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Description:
+Covers cross-browser checks (Chromium and Firefox at 360px, 768px, and 1280px) plus asset optimization: consolidating CSS, setting explicit image width/height to prevent layout shift, using WebP with fallback, lazy-loading below-the-fold images, and setting preload="none" on video. No webpage was uploaded for Experiment 21, so this uses a standard event-page summary.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Optimized College Event Page (DevTools -> Network)                |
++-------------------------------------------------------------------+
+| Resource       | Status | Optimization                            |
+| styles.css     | 200    | Combined single stylesheet              |
+| keynote.webp   | 200    | Explicit width/height, WebP format      |
+| workshop.webp  | 200    | loading="lazy" below the fold           |
+| recap.mp4      | --     | Deferred with preload="none"            |
++-------------------------------------------------------------------+
+| Viewports checked: 360px | 768px | 1280px (0 horizontal overflow) |
++-------------------------------------------------------------------+

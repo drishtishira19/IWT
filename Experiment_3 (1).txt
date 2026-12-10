@@ -1,0 +1,24 @@
+Experiment No. 3.
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Description:
+Structures a Department of Computer Science and Engineering page around landmark regions instead of plain <div> wrappers so navigation, main sections, updates, side notices, and footer metadata stay clear. No webpage was uploaded for Experiment 3, so this uses a standard CSE layout.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Department of Computer Science and Engineering                    |
++-------------------------------------------------------------------+
+| <header>  Department of CSE - Chitkara University                 |
+| <nav>     About | Updates | Labs                                  |
+|                                                                   |
+| <section> About the Department                                    |
+|           Programming, web technologies, and systems labs.        |
+|                                                                   |
+| <article> IWT Practical File (26CSE0106)                          |
+|           Verify semantic landmarks before submission.            |
+|                                                                   |
+| <aside>   Lab Notice: Bring practical index sheet.                |
+| <footer>  Department of CSE - 26CSE0106                           |
++-------------------------------------------------------------------+

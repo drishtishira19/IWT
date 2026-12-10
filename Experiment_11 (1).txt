@@ -1,0 +1,26 @@
+Experiment No. 11.
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Description:
+This page builds "CSS Styling Demonstration" with three sections: Internal CSS Section (<style> in <head>), External CSS Section (style.css linked via <link>), and Typography & Text Styling (font size, line height, letter spacing, and color units). Note: visual colors and spacing are not preserved in extracted text, so capture a real browser screenshot for submission.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| CSS Styling Demonstration                                         |
++-------------------------------------------------------------------+
+| CSS Styling Demonstration                                         |
+|                                                                   |
+| Internal CSS Section                                              |
+| This section is styled using an internal <style> tag placed in    |
+| the head section of the document.                                 |
+|                                                                   |
+| External CSS Section                                              |
+| This section is styled using an external stylesheet ( style.css ) |
+| linked via the <link> tag.                                        |
+|                                                                   |
+| Typography & Text Styling                                         |
+| This paragraph demonstrates custom text styling including font    |
+| size, line height, letter spacing, and color units.               |
++-------------------------------------------------------------------+

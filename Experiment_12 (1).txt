@@ -1,0 +1,19 @@
+Experiment No. 12.
+
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Description:
+Shows how inherited properties (such as font-family) flow from body while conflicting color rules resolve by specificity: ID (1,0,0) overrides class (0,1,0), which overrides element (0,0,1). No webpage was uploaded for Experiment 12, so this uses a standard profile example.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Selectors, Specificity, and Inheritance                           |
++-------------------------------------------------------------------+
+| Student Profile                                                   |
+| Element selector p            -> slate text  (0,0,1)              |
+| Class selector .bio           -> teal text   (0,1,0)              |
+| ID selector #highlight        -> rust text   (1,0,0)              |
+| Attribute a[target="_blank"]  -> bold link                        |
+| Combined section.profile > ul -> spaced list items                |
++-------------------------------------------------------------------+

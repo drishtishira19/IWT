@@ -1,0 +1,21 @@
+Experiment No. 24.
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Description:
+Brings semantic HTML5, custom CSS3 hover/focus rules, and Bootstrap 5 (navbar, responsive cards, form) together into a deployable Campus Tech Fest mini project checked for validation, keyboard flow, and subpath-safe assets. No webpage was uploaded for Experiment 24, so this uses the Campus Tech Fest summary.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| [Navbar] Tech Fest 2026                        Tracks   Register  |
++-------------------------------------------------------------------+
+| Campus Tech Fest 2026                                             |
+| +-----------------+ +---------------------+ +-------------------+ |
+| | Web Sprint      | | Accessibility Audit | | UI Debug          | |
+| +-----------------+ +---------------------+ +-------------------+ |
+|                                                                   |
+| Team Registration                                                 |
+| Team Name [              ]  Track [ Web Sprint v ]  [ Register ]  |
+| Status: Registered <Team> for Web Sprint.                         |
++-------------------------------------------------------------------+

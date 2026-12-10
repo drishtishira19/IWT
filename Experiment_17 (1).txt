@@ -1,0 +1,19 @@
+Experiment No. 17.
+
+Aim:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Description:
+Combines hover/active transforms (translateY, scale), smooth property transitions, and a repeating @keyframes pulse animation so state changes feel responsive without JavaScript. No webpage was uploaded for Experiment 17, so this uses a showcase card example.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Transforms, Transitions, and Animations                           |
++-------------------------------------------------------------------+
+|   +-----------------------------------+                           |
+|   | [ Gradient banner: scale(1.03) ]  |  <- card lifts -6px       |
+|   | (*) Lab Showcase                  |  <- pulsing status dot    |
+|   | Hover card or click button.       |                           |
+|   | [ Open Demo ]                     |  <- scales 0.97 on click  |
+|   +-----------------------------------+                           |
++-------------------------------------------------------------------+

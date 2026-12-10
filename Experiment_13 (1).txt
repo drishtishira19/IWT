@@ -1,0 +1,20 @@
+Experiment No. 13.
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Description:
+Demonstrates the CSS box model with box-sizing: border-box so padding and border stay inside the declared 300px card width instead of expanding it. No webpage was uploaded for Experiment 13, so this uses a sample campus card.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| CSS Box Model Card (box-sizing: border-box)                       |
++-------------------------------------------------------------------+
+|   +---------------------------------------+                       |
+|   | Campus Print Pass                     |                       |
+|   | INR 199 / semester                    |                       |
+|   | 150 black-and-white lab record pages. |                       |
+|   | [ Select Plan ]                       |                       |
+|   +---------------------------------------+                       |
+| DevTools Box Model: width 300px includes padding (20px) + border  |
++-------------------------------------------------------------------+

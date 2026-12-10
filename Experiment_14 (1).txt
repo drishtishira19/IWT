@@ -1,0 +1,18 @@
+Experiment No. 14.
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Description:
+Arranges menu cards in a wrapping flex container with gap spacing and flex: 1 1 220px so items sit side by side on desktop and wrap cleanly on narrow screens. No webpage was uploaded for Experiment 14, so this uses a campus canteen example.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Campus Canteen Menu (CSS Flexbox)                                 |
++-------------------------------------------------------------------+
+| +-------------------+ +-------------------+ +-------------------+ |
+| | Aloo Paratha  50  | | Rajma Chawal  70  | | Masala Chai   20  | |
+| | Curd and pickle.  | | Rice and beans.   | | Ginger cardamom.  | |
+| +-------------------+ +-------------------+ +-------------------+ |
+| Narrow screen (< 520px): cards wrap vertically without overflow.  |
++-------------------------------------------------------------------+

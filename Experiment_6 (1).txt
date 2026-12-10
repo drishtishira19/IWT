@@ -1,0 +1,28 @@
+Experiment No. 6.
+
+Aim:
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Description:
+This page implements "Student Registration Portal" with Full Name, Email Address, and Password inputs, Gender radio buttons (Male, Female), Hobbies checkboxes (Reading, Coding, Sports), a Department dropdown (Computer Science, Information Technology, Electronics), an Address textarea, and Register / Reset buttons.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Student Registration Portal                                       |
++-------------------------------------------------------------------+
+| Full Name:      [                         ]                       |
+| Email Address:  [                         ]                       |
+| Password:       [                         ]                       |
+|                                                                   |
+| Gender:  ( ) Male   ( ) Female                                    |
+| Hobbies: [ ] Reading  [ ] Coding  [ ] Sports                      |
+|                                                                   |
+| Department: [ Computer Science        v ]                         |
+|                                                                   |
+| Address:                                                          |
+| +-----------------------------------+                             |
+| |                                   |                             |
+| +-----------------------------------+                             |
+|                                                                   |
+| [ Register ]  [ Reset ]                                           |
++-------------------------------------------------------------------+

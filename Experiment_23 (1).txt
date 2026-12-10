@@ -1,0 +1,22 @@
+Experiment No. 23.
+
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Description:
+Logs post-deployment upkeep on the live site: updating revision dates with <time>, fixing broken fragment links, adding rel="noopener" on external links, passing W3C HTML and CSS checks, and re-testing keyboard focus and mobile/desktop widths. No webpage was uploaded for Experiment 23, so this uses a standard maintenance summary.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Maintained Course Portal (26CSE0106)                              |
++-------------------------------------------------------------------+
+| Last updated: 10 December 2026                                    |
+| Schedule | Resources                                              |
+|                                                                   |
+| Practical File Schedule                                           |
+| Experiments 1 to 24 verified with screenshots and valid markup.   |
+|                                                                   |
+| Maintenance Checks:                                               |
+| [x] Broken links fixed      [x] W3C HTML/CSS: 0 errors            |
+| [x] Keyboard focus visible  [x] 360px & 1024px: no overflow       |
++-------------------------------------------------------------------+

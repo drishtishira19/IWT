@@ -1,0 +1,19 @@
+Experiment No. 1.
+
+Aim:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Description:
+Covers the request-response cycle between a browser (client) and web server, plus the steps to inspect Request URL, Method, Status Code (200 OK), and headers in Browser DevTools -> Network. No webpage was uploaded for Experiment 1, so this uses the standard IWT (26CSE0106) practical write-up.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| DevTools -> Network (Preserve log: ON)                            |
++-------------------------------------------------------------------+
+| Name             | Status | Type     | Notes                      |
+| index.html       | 200    | document | GET request from browser   |
+| styles.css       | 200    | stylesheet | Linked CSS asset         |
++-------------------------------------------------------------------+
+| Headers: Request Method: GET | Status Code: 200 OK                |
+| Response Headers: content-type: text/html; charset=UTF-8          |
++-------------------------------------------------------------------+

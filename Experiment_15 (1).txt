@@ -1,0 +1,16 @@
+Experiment No. 15.
+
+Aim:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Description:
+Builds a mobile-first news layout using vh, vw, rem, and clamp() so typography and spacing scale smoothly, then switches from a single column to two columns at 600px and three columns at 960px. No webpage was uploaded for Experiment 15, so this uses a standard campus news layout.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Campus Dispatch (Responsive Media Queries)                        |
++-------------------------------------------------------------------+
+| Phone (< 600px):   [ Story 1 ] -> [ Story 2 ] -> [ Story 3 ]      |
+| Tablet (600px+):   [ Story 1 ] [ Story 2 ] / [ Story 3 ]          |
+| Desktop (960px+):  [ Story 1 ] [ Story 2 ] [ Story 3 ]            |
++-------------------------------------------------------------------+

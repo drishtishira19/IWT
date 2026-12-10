@@ -1,0 +1,38 @@
+Experiment No. 10.
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Description:
+This page keeps the same "Student Portal Dashboard" layout as Experiment 9 (Dashboard, My Courses, Feedback, Support; Announcements; Enrolled Courses; Student Feedback Form with Rating radio options; Quick Support) under the title "Accessible Student Portal". Note: accessibility markup (<label for>, aria-*, landmarks, focus styles) does not show in extracted text, so verify those attributes in your .html source.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Accessible Student Portal                                         |
++-------------------------------------------------------------------+
+| Student Portal Dashboard                                          |
+| Welcome back to your academic hub.                                |
+| * Dashboard   * My Courses   * Feedback   * Support               |
+|                                                                   |
+| Announcements                                                     |
+| Semester Registration Open                                        |
+| Please ensure you complete your course registration before the    |
+| end of the week.                                                  |
+|                                                                   |
+| Enrolled Courses                                                  |
+| * Computer Science 101 - Dr. Sharma                               |
+| * Web Development Fundamentals - Prof. Verma                      |
+|                                                                   |
+| Student Feedback Form                                             |
+| Student Name:     [                         ]                     |
+| Email Address:    [                         ]                     |
+| Rating:  ( ) Excellent   ( ) Good   ( ) Average                   |
+| Feedback Message: [                                     ]         |
+| [ Submit Feedback ]  [ Reset ]                                    |
+|                                                                   |
+| Quick Support                                                     |
+| If you encounter technical issues with your portal, contact the   |
+| IT helpdesk immediately.                                          |
+|                                                                   |
+| (c) 2026 Student Portal. All rights reserved.                     |
++-------------------------------------------------------------------+

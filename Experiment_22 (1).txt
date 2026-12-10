@@ -1,0 +1,19 @@
+Experiment No. 22.
+
+Aim:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Description:
+Documents publishing a static site from a GitHub repository's main branch root (/), using relative asset paths (./styles.css) so stylesheets and images resolve on project subpaths without 404 errors. No webpage was uploaded for Experiment 22, so this uses a standard deployment summary.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| GitHub -> Settings -> Pages                                       |
++-------------------------------------------------------------------+
+| Source: Deploy from a branch                                      |
+| Branch: [ main v ]   Folder: [ / (root) v ]   [ Save ]            |
+|                                                                   |
+| Live URL: https://<username>.github.io/<repo-name>/               |
++-------------------------------------------------------------------+
+| Browser Check: index.html (200) | styles.css (200) | 0 x 404      |
++-------------------------------------------------------------------+

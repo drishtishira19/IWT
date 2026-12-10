@@ -1,0 +1,47 @@
+Experiment No. 4.
+
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Description:
+This page presents "Course Information: Computer Science 101" with section navigation (Overview | Syllabus | Schedule | Course Details). It pairs an unordered nested syllabus list (Modules 1 to 3) with a 4-week ordered schedule list, a Course Details table for CS101 (Dr. Sharma, 4 Weeks, 3 credits) and CS102 (Dr. Verma, 6 Weeks, 4 credits), and a link to the Reference Portal.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Course Information                                                |
++-------------------------------------------------------------------+
+| Navigation: Overview | Syllabus | Schedule | Course Details       |
+|                                                                   |
+| Course Information: Computer Science 101                          |
+| Welcome to the official course page for introductory computer     |
+| science and programming fundamentals.                             |
+|                                                                   |
+| Course Overview                                                   |
+| This course is designed for first-year undergraduate students to  |
+| build a strong foundation in programming and web structures.      |
+|                                                                   |
+| Course Syllabus (Unordered & Nested Lists)                        |
+| * Module 1: Introduction to Computers                             |
+|   o Hardware and software basics                                  |
+|   o Introduction to internet and servers                          |
+| * Module 2: HTML5 Fundamentals                                    |
+|   o Document structure and headings                               |
+|   o Lists, tables, and hyperlinks                                 |
+| * Module 3: Basic Programming Concepts                            |
+|                                                                   |
+| Weekly Schedule (Ordered List)                                    |
+| 1. Week 1: Introduction to web standards and basic HTML tags      |
+| 2. Week 2: Building lists, tables, and navigation links           |
+| 3. Week 3: Client-server architecture and HTTP requests           |
+| 4. Week 4: Final project review and evaluation                    |
+|                                                                   |
+| Course Details (Table)                                            |
+| +-------------+------------+----------+---------+                 |
+| | Course Code | Instructor | Duration | Credits |                 |
+| +-------------+------------+----------+---------+                 |
+| | CS101       | Dr. Sharma | 4 Weeks  | 3       |                 |
+| | CS102       | Dr. Verma  | 6 Weeks  | 4       |                 |
+| +-------------+------------+----------+---------+                 |
+|                                                                   |
+| For additional learning materials, please visit [Reference Portal]|
++-------------------------------------------------------------------+

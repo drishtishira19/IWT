@@ -1,0 +1,33 @@
+Experiment No. 8.
+
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Description:
+This page builds "Online Learning Portal" (title: "Online College Courses - Computer Science Department") with a four-item navigation list (Home, Courses, About Us, Contact), a "Featured Online Courses" section covering Introduction to Web Development, Data Structures and Algorithms in C, and Student Support, and a 2026 copyright footer. Note: only rendered page text came through, so check <meta>, <link rel="icon">, and semantic tags in your .html file.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Online College Courses - Computer Science Department              |
++-------------------------------------------------------------------+
+| Online Learning Portal                                            |
+| Advance your career with accredited online college courses.       |
+|                                                                   |
+| * Home   * Courses   * About Us   * Contact                       |
+|                                                                   |
+| Featured Online Courses                                           |
+|                                                                   |
+| Introduction to Web Development                                   |
+| Learn HTML5, CSS3, and basic JavaScript to build responsive       |
+| modern websites from scratch.                                     |
+|                                                                   |
+| Data Structures and Algorithms in C                               |
+| Master core programming logic, array manipulation, and efficient  |
+| sorting techniques.                                               |
+|                                                                   |
+| Student Support                                                   |
+| 24/7 technical assistance and academic counseling available for   |
+| all enrolled students.                                            |
+|                                                                   |
+| (c) 2026 Online College Portal. All rights reserved.              |
++-------------------------------------------------------------------+

@@ -1,0 +1,30 @@
+Experiment No. 7.
+
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Description:
+This version extends Experiment 6's "Student Registration Portal" by adding Age and Roll Number (4 digits) inputs plus a placeholder "Select Department" dropdown option before Computer Science, Information Technology, and Electronics. Note: HTML attributes (required, pattern, min, max, minlength, maxlength) do not appear in rendered page text, so verify them in your .html file.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Student Registration Portal                                       |
++-------------------------------------------------------------------+
+| Full Name:                [                         ]             |
+| Email Address:            [                         ]             |
+| Password:                 [                         ]             |
+| Age:                      [        ]                              |
+| Roll Number (4 digits):   [        ]                              |
+|                                                                   |
+| Gender:  ( ) Male   ( ) Female                                    |
+| Hobbies: [ ] Reading  [ ] Coding  [ ] Sports                      |
+|                                                                   |
+| Department: [ Select Department       v ]                         |
+|                                                                   |
+| Address:                                                          |
+| +-----------------------------------+                             |
+| |                                   |                             |
+| +-----------------------------------+                             |
+|                                                                   |
+| [ Register ]  [ Reset ]                                           |
++-------------------------------------------------------------------+

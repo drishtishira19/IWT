@@ -1,0 +1,36 @@
+Experiment No. 20.
+
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Description:
+This page builds "Chitkara University College Portal" (title: "College Website - Corrected & Validated") with navigation items (Overview, Common Errors, DevTools) and three sections: Overview of Website Debugging, Common HTML & CSS Errors Fixed (broken links, Flexbox alignment/wrapping, unclosed tags and missing alt attributes), and Using Browser Developer Tools (Elements panel and Console), ending with a 2026 footer.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| College Website - Corrected & Validated                           |
++-------------------------------------------------------------------+
+| Chitkara University College Portal                                |
+| Debugging and Validating HTML5 & CSS3 Webpages                    |
+| * Overview   * Common Errors   * DevTools                         |
+|                                                                   |
+| Overview of Website Debugging                                     |
+| When web elements are incorrectly aligned, links fail, or         |
+| validation errors occur, Browser Developer Tools help inspect     |
+| the DOM and CSS box model in real-time.                           |
+|                                                                   |
+| Common HTML & CSS Errors Fixed                                    |
+| * Broken Links: Fixed unclosed anchor tags and incorrect href     |
+|   attribute values.                                               |
+| * Alignment Issues: Corrected CSS Flexbox alignment and missing   |
+|   container wrapping.                                             |
+| * Validation Errors: Resolved unclosed tags and added missing     |
+|   alt attributes for accessibility.                               |
+|                                                                   |
+| Using Browser Developer Tools                                     |
+| Inspect layout flaws by right-clicking elements, checking the     |
+| Elements panel for DOM structure, and reviewing the Console for   |
+| syntax or network errors.                                         |
+|                                                                   |
+| (c) 2026 College Portal. All rights reserved.                     |
++-------------------------------------------------------------------+

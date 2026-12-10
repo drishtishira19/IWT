@@ -1,0 +1,18 @@
+Experiment No. 18.
+
+Aim:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+
+Description:
+Uses Bootstrap's container, row, gutter (g-3), and responsive columns (col-12 col-md-8 and col-12 col-md-4) with spacing, background, and border utilities instead of custom layout CSS. No webpage was uploaded for Experiment 18, so this uses a dashboard layout.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| CSE Lab Dashboard (26CSE0106)                                     |
++-------------------------------------------------------------------+
+| Desktop (md+):                                                    |
+| +---------------------------------------+ +---------------------+ |
+| | Main Content (col-md-8)               | | Sidebar (col-md-4)  | |
+| +---------------------------------------+ +---------------------+ |
+| Mobile (< 768px): Main Content (col-12) stacked above Sidebar     |
++-------------------------------------------------------------------+

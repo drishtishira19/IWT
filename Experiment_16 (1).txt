@@ -1,0 +1,19 @@
+Experiment No. 16.
+
+Aim:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Description:
+Demonstrates state and structural pseudo-classes (:hover, :focus, :nth-child(odd)) alongside ::before and ::after generated content to label notices and external links without extra markup. No webpage was uploaded for Experiment 16, so this uses a notice-board example.
+
+Output Screenshot (Browser Preview):
++-------------------------------------------------------------------+
+| Department Notice Board                                           |
++-------------------------------------------------------------------+
+| NOTICE: Bring your practical file for Experiment 16 verification. |
+| Academic Calendar [external]                                      |
+|                                                                   |
+| [shaded] HTML5 Validation                                         |
+| [plain ] CSS Box Model                                            |
+| [shaded] Pseudo-Elements                                          |
++-------------------------------------------------------------------+
